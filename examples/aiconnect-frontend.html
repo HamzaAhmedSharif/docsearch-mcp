@@ -1,0 +1,26 @@
+<!doctype html>
+<!--
+  Sketch: AI Connect Web Components front end pointing at this MCP server.
+
+  NOT verified end-to-end. AI Connect runs on each visitor's own
+  ChatGPT/Claude/Gemini/OpenRouter account via the AI Wallet extension,
+  which cannot be exercised from a local checkout without that account
+  system. Treat the element/attribute names below as placeholders to be
+  confirmed against https://tensorpass.app/docs/guides/mcp-tools and the
+  examples/web-components example in github.com/tensorpass/aiconnect
+  before use. What IS verified is the MCP server itself (see README:
+  pytest, eval, and scripts/smoke_client.py over Streamable HTTP).
+-->
+<html lang="en">
+<head><meta charset="utf-8"><title>docsearch + AI Connect sketch</title></head>
+<body>
+  <h1>Ask the docs</h1>
+  <!-- Placeholder element: confirm name/attributes in AI Connect docs. -->
+  <aiconnect-chat mcp-url="http://127.0.0.1:8765/mcp"></aiconnect-chat>
+  <script type="module">
+    // Placeholder import: confirm the published package name in the
+    // @tensorpass/aiconnect-elements documentation before use.
+    // import "@tensorpass/aiconnect-elements";
+  </script>
+</body>
+</html>
